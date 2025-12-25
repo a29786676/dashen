@@ -1,0 +1,25 @@
+﻿# dependencies
+node_modules/
+
+# build/cache
+dist/
+build/
+.cache/
+.DS_Store
+Thumbs.db
+
+# env
+.env
+.env.*
+
+# logs
+*.log
+
+# packages / binaries
+apk/
+*.apk
+*.ipa
+*.exe
+
+# local data
+visitors.json

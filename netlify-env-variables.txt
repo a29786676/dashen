@@ -1,0 +1,16 @@
+# Netlify 环境变量配置
+# 复制这些变量到 Netlify Dashboard 的 Environment Variables 中
+
+# 数据库配置（必需 - 选择其中一个）
+FAUNADB_SECRET=your_faunadb_secret_key
+
+# 或者使用 Redis（可选）
+# UPSTASH_REDIS_REST_URL=your_redis_url
+# UPSTASH_REDIS_REST_TOKEN=your_redis_token
+
+# Facebook 广告优化配置（可选）
+FACEBOOK_PIXEL_ID=899438465852059
+FACEBOOK_ACCESS_TOKEN=EAAS7KDZBuwzQBQYSLl3NujCcAeNZBuWFQ1I1kCkv28ZBKPVMgH1BFlZBQ9ICyJrly2EB6M3c4TTyo5sUE36tiZCYigdFDCTDVtcxSp1ZAsi8EceBbKld9aEixATTWabDULQwKl3XFzcFhnUdfkoMI4UMbe8b0BisurvkstigecbR1RvtZCPL6Tgk7eZBll0V6gZDZD
+
+# 调试模式（可选）
+# DEBUG=true

@@ -1,0 +1,20 @@
+{
+  "name": "npn-poker-website",
+  "version": "1.0.0",
+  "description": "NPN Poker Website with Visitor Tracking",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "poker",
+    "website",
+    "visitor-tracking"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "faunadb": "^5.0.0"
+  }
+}

@@ -1,0 +1,192 @@
+[
+  {
+    "id": "click_santiao_mjl6u5zf",
+    "type": "click",
+    "clickType": "santiao",
+    "count": 2,
+    "firstClick": "2025-12-25T08:35:49.323Z",
+    "lastClick": "2025-12-25T08:35:49.326Z",
+    "ip": "::1",
+    "clicks": [
+      {
+        "timestamp": "2025-12-25T08:35:49.324Z",
+        "ip": "::1",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+      },
+      {
+        "timestamp": "2025-12-25T08:35:49.326Z",
+        "ip": "::1",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+      }
+    ]
+  },
+  {
+    "id": "click_wechat_mjl6u3zr",
+    "type": "click",
+    "clickType": "wechat",
+    "count": 1,
+    "firstClick": "2025-12-25T08:35:46.743Z",
+    "lastClick": "2025-12-25T08:35:46.743Z",
+    "ip": "::1",
+    "clicks": [
+      {
+        "timestamp": "2025-12-25T08:35:46.743Z",
+        "ip": "::1",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+      }
+    ]
+  },
+  {
+    "id": "mjl6u0ssbbdsklm2ed",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+    "language": "zh-CN",
+    "platform": "Win32",
+    "screenWidth": 1920,
+    "screenHeight": 1080,
+    "referrer": "直接访问",
+    "timestamp": "2025-12-25T08:35:42.602Z",
+    "page": "/",
+    "url": "http://localhost:8080/",
+    "ip": "::1",
+    "serverTimestamp": "2025-12-25T08:35:42.604Z",
+    "visitDate": "2025/12/25 16:35:42"
+  },
+  {
+    "id": "mjl6pxy07cmlkisnl3",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+    "language": "zh-CN",
+    "platform": "Win32",
+    "screenWidth": 1920,
+    "screenHeight": 1080,
+    "referrer": "直接访问",
+    "timestamp": "2025-12-25T08:32:32.278Z",
+    "page": "/",
+    "url": "http://localhost:8080/",
+    "ip": "::1",
+    "serverTimestamp": "2025-12-25T08:32:32.280Z",
+    "visitDate": "2025/12/25 16:32:32"
+  },
+  {
+    "id": "event_page_scroll_50_mjl6mih5",
+    "type": "event",
+    "eventType": "page_scroll_50",
+    "count": 2,
+    "firstEvent": "2025-12-25T08:29:52.265Z",
+    "lastEvent": "2025-12-25T08:35:44.201Z",
+    "ip": "::1",
+    "events": [
+      {
+        "timestamp": "2025-12-25T08:29:52.265Z",
+        "ip": "::1",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+      },
+      {
+        "timestamp": "2025-12-25T08:35:44.201Z",
+        "ip": "::1",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+      }
+    ]
+  },
+  {
+    "id": "mjl6mfxu31xjns4ue9o",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+    "language": "zh-CN",
+    "platform": "Win32",
+    "screenWidth": 1920,
+    "screenHeight": 1080,
+    "referrer": "直接访问",
+    "timestamp": "2025-12-25T08:29:48.974Z",
+    "page": "/",
+    "url": "http://localhost:8080/",
+    "ip": "::1",
+    "serverTimestamp": "2025-12-25T08:29:48.978Z",
+    "visitDate": "2025/12/25 16:29:48"
+  },
+  {
+    "id": "click_telegram_mjl6i88l",
+    "type": "click",
+    "clickType": "telegram",
+    "count": 1,
+    "firstClick": "2025-12-25T08:26:32.373Z",
+    "lastClick": "2025-12-25T08:26:32.373Z",
+    "ip": "::1",
+    "clicks": [
+      {
+        "timestamp": "2025-12-25T08:26:32.373Z",
+        "ip": "::1",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+      }
+    ]
+  },
+  {
+    "id": "click_whatsapp_mjl6hzt1",
+    "type": "click",
+    "clickType": "whatsapp",
+    "count": 3,
+    "firstClick": "2025-12-25T08:26:21.445Z",
+    "lastClick": "2025-12-25T08:35:50.847Z",
+    "ip": "::1",
+    "clicks": [
+      {
+        "timestamp": "2025-12-25T08:26:21.445Z",
+        "ip": "::1",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+      },
+      {
+        "timestamp": "2025-12-25T08:29:54.584Z",
+        "ip": "::1",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+      },
+      {
+        "timestamp": "2025-12-25T08:35:50.847Z",
+        "ip": "::1",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+      }
+    ]
+  },
+  {
+    "id": "mjl6hmvqnxu03el4hf",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+    "language": "zh-CN",
+    "platform": "Win32",
+    "screenWidth": 1920,
+    "screenHeight": 1080,
+    "referrer": "直接访问",
+    "timestamp": "2025-12-25T08:26:04.691Z",
+    "page": "/",
+    "url": "http://localhost:8080/",
+    "ip": "::1",
+    "serverTimestamp": "2025-12-25T08:26:04.694Z",
+    "visitDate": "2025/12/25 16:26:04"
+  },
+  {
+    "id": "mjdml84gkvbta2pa5rp",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+    "language": "zh-CN",
+    "platform": "Win32",
+    "screenWidth": 1920,
+    "screenHeight": 1080,
+    "referrer": "直接访问",
+    "timestamp": "2025-12-20T01:34:36.638Z",
+    "page": "/",
+    "url": "http://localhost:8080/",
+    "ip": "::1",
+    "serverTimestamp": "2025-12-20T01:34:36.640Z",
+    "visitDate": "2025/12/20 09:34:36"
+  },
+  {
+    "id": "mjccyg6wxljnf7izy7k",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+    "language": "zh-CN",
+    "platform": "Win32",
+    "screenWidth": 1920,
+    "screenHeight": 1080,
+    "referrer": "直接访问",
+    "timestamp": "2025-12-19T04:17:11.287Z",
+    "page": "/",
+    "url": "http://localhost:8080/",
+    "ip": "::1",
+    "serverTimestamp": "2025-12-19T04:17:11.288Z",
+    "visitDate": "2025/12/19 12:17:11"
+  }
+]

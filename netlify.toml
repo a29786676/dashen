@@ -1,0 +1,56 @@
+[build]
+  # 发布目录（静态文件）
+  publish = "."
+  # Functions目录
+  functions = "netlify/functions"
+
+# 重定向规则 - 将所有API请求重定向到Functions
+[[redirects]]
+  from = "/api/visitor/:id"
+  to = "/.netlify/functions/api-visitor/:id"
+  status = 200
+
+[[redirects]]
+  from = "/api/visitor"
+  to = "/.netlify/functions/api-visitor"
+  status = 200
+
+[[redirects]]
+  from = "/api/visitors"
+  to = "/.netlify/functions/api-visitors"
+  status = 200
+
+[[redirects]]
+  from = "/api/click"
+  to = "/.netlify/functions/api-click"
+  status = 200
+
+[[redirects]]
+  from = "/api/event"
+  to = "/.netlify/functions/api-event"
+  status = 200
+
+# 安全头
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# 静态文件缓存
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*.css"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*.js"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

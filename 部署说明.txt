@@ -1,0 +1,108 @@
+========================================
+  NPN Poker 网站部署说明
+========================================
+
+一、部署前准备
+---------------
+1. 确保已安装 Node.js (版本 12 或更高)
+   - 下载地址: https://nodejs.org/
+   - 安装后验证: 打开命令行，输入 node --version
+
+2. 文件说明:
+   - server.js - 服务器主程序
+   - visitor-tracker-server.js - 客户端访客追踪脚本（发送数据到服务器）
+   - admin-server.js - 后台管理脚本（从服务器获取数据）
+   - visitors.json - 访客数据存储文件（自动创建）
+
+二、本地部署步骤
+---------------
+1. 双击运行: 启动服务器-部署版.bat
+
+2. 服务器启动后:
+   - 网站地址: http://localhost:8080
+   - 管理后台: http://localhost:8080/admin.html
+   - 访客数据文件: visitors.json
+
+3. 停止服务器:
+   - 在命令行窗口按 Ctrl+C
+
+三、生产环境部署（VPS/云服务器）
+---------------------------------
+1. 上传所有文件到服务器
+
+2. 使用 PM2 管理进程（推荐）:
+   npm install -g pm2
+   pm2 start server.js --name npn-poker
+   pm2 save
+   pm2 startup
+
+3. 或使用 systemd（Linux）:
+   创建 /etc/systemd/system/npn-poker.service:
+   
+   [Unit]
+   Description=NPN Poker Website
+   After=network.target
+   
+   [Service]
+   Type=simple
+   User=your-user
+   WorkingDirectory=/path/to/website
+   ExecStart=/usr/bin/node server.js
+   Restart=always
+   
+   [Install]
+   WantedBy=multi-user.target
+   
+   然后运行:
+   sudo systemctl enable npn-poker
+   sudo systemctl start npn-poker
+
+4. 配置 Nginx 反向代理（可选）:
+   server {
+       listen 80;
+       server_name your-domain.com;
+       
+       location / {
+           proxy_pass http://localhost:8080;
+           proxy_set_header Host $host;
+           proxy_set_header X-Real-IP $remote_addr;
+           proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+       }
+   }
+
+四、访客追踪功能
+---------------
+1. 访客访问网站时，数据会自动发送到服务器
+2. 数据存储在 visitors.json 文件中
+3. 访问 admin.html 查看所有访客信息
+4. 支持的功能:
+   - 查看访客IP、访问时间、浏览器等信息
+   - 筛选和搜索访客记录
+   - 导出CSV文件
+   - 删除单条记录或清空所有记录
+
+五、注意事项
+-----------
+1. visitors.json 文件会不断增长，建议定期备份
+2. 默认最多保存 10000 条记录
+3. 如需修改端口，编辑 server.js 中的 PORT 变量
+4. 生产环境建议配置防火墙，只开放必要端口
+5. 定期检查服务器日志，确保服务正常运行
+
+六、故障排除
+-----------
+1. 服务器无法启动:
+   - 检查端口 8080 是否被占用
+   - 检查 Node.js 是否正确安装
+   - 查看错误信息
+
+2. 访客数据无法保存:
+   - 检查 visitors.json 文件权限
+   - 检查磁盘空间是否充足
+
+3. 管理后台无法加载数据:
+   - 确认服务器正在运行
+   - 检查浏览器控制台错误信息
+   - 确认 API 路径正确
+
+========================================

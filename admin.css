@@ -1,0 +1,339 @@
+/* 管理页面样式 */
+.admin-container {
+    min-height: 100vh;
+    background: var(--dark-bg);
+    color: var(--dark-text);
+}
+
+.admin-header {
+    background: var(--dark-card);
+    border-bottom: 1px solid var(--border-color);
+    padding: 2rem 0;
+    margin-bottom: 2rem;
+}
+
+.admin-header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.admin-header h1 i {
+    color: var(--primary-color);
+}
+
+.admin-actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.btn-danger {
+    background: #dc3545;
+    color: white;
+}
+
+.btn-danger:hover {
+    background: #c82333;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+}
+
+.admin-main {
+    padding-bottom: 3rem;
+}
+
+/* 统计卡片 */
+.stats-section {
+    margin-bottom: 3rem;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.stat-card {
+    background: var(--dark-card);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    transition: all 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--primary-color);
+}
+
+.stat-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 12px;
+    background: var(--gradient-1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: white;
+}
+
+.stat-icon.today {
+    background: linear-gradient(135deg, #07c160 0%, #06a050 100%);
+}
+
+.stat-icon.unique {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+}
+
+.stat-icon.browsers {
+    background: linear-gradient(135deg, #feca57 0%, #ff9ff3 100%);
+}
+
+.stat-icon.clicks {
+    background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
+}
+
+.stat-icon.events {
+    background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+}
+
+.stat-content h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: var(--dark-text);
+}
+
+.stat-content p {
+    color: var(--dark-text-secondary);
+    font-size: 0.9rem;
+}
+
+/* 图表区域 */
+.chart-section {
+    margin-bottom: 3rem;
+    background: var(--dark-card);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 2rem;
+}
+
+.chart-section h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.chart-section h2 i {
+    color: var(--primary-color);
+}
+
+.chart-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.browser-item {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex: 1;
+    min-width: 200px;
+}
+
+.browser-item .browser-name {
+    font-weight: 600;
+    color: var(--dark-text);
+}
+
+.browser-item .browser-count {
+    color: var(--primary-color);
+    font-weight: 700;
+    margin-left: auto;
+}
+
+/* 访客记录区域 */
+.visitors-section {
+    background: var(--dark-card);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 2rem;
+}
+
+.visitors-section .section-header {
+    margin-bottom: 1.5rem;
+}
+
+.visitors-section .section-header h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.visitors-section .section-header h2 i {
+    color: var(--primary-color);
+}
+
+.filter-controls {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.search-input,
+.filter-select {
+    padding: 0.75rem 1rem;
+    background: var(--dark-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    color: var(--dark-text);
+    font-size: 0.9rem;
+    flex: 1;
+    min-width: 200px;
+}
+
+.search-input:focus,
+.filter-select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.visitors-table-container {
+    overflow-x: auto;
+    margin-bottom: 1.5rem;
+}
+
+.visitors-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.visitors-table thead {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.visitors-table th {
+    padding: 1rem;
+    text-align: left;
+    font-weight: 600;
+    color: var(--dark-text);
+    border-bottom: 2px solid var(--border-color);
+    white-space: nowrap;
+}
+
+.visitors-table td {
+    padding: 1rem;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--dark-text-secondary);
+}
+
+.visitors-table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.visitors-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 3rem !important;
+    color: var(--dark-text-secondary);
+}
+
+.ip-address {
+    font-family: 'Courier New', monospace;
+    color: var(--primary-color);
+}
+
+.browser-badge {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    background: rgba(0, 136, 204, 0.2);
+    border: 1px solid var(--primary-color);
+    border-radius: 12px;
+    font-size: 0.85rem;
+    color: var(--primary-color);
+}
+
+.delete-btn {
+    background: transparent;
+    border: 1px solid #dc3545;
+    color: #dc3545;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-size: 0.85rem;
+}
+
+.delete-btn:hover {
+    background: #dc3545;
+    color: white;
+}
+
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+#pageInfo {
+    color: var(--dark-text-secondary);
+    font-size: 0.9rem;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .admin-actions {
+        flex-direction: column;
+    }
+
+    .admin-actions .btn {
+        width: 100%;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-controls {
+        flex-direction: column;
+    }
+
+    .search-input,
+    .filter-select {
+        width: 100%;
+    }
+
+    .visitors-table {
+        font-size: 0.85rem;
+    }
+
+    .visitors-table th,
+    .visitors-table td {
+        padding: 0.75rem 0.5rem;
+    }
+}

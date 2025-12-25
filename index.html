@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>NPNPoker - The #1 Online Poker Network on ClubGG</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Facebook Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '899438465852059');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=899438465852059&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Facebook Pixel Code -->
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <span class="logo-text">NPNPoker</span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#how-to-join" class="nav-link" data-i18n="nav-how-to-join">How to Join</a></li>
+                    <li><a href="#promotions" class="nav-link" data-i18n="nav-promotions">Promotions</a></li>
+                    <li><a href="#our-clubs" class="nav-link" data-i18n="nav-our-clubs">Our Clubs</a></li>
+                    <li><a href="#poker-agents" class="nav-link" data-i18n="nav-poker-agents">Poker Agents</a></li>
+                    <li><a href="https://t.me/NPNspoker" target="_blank" class="nav-link" data-i18n="nav-contact">Contact Us</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <div class="language-selector">
+                        <button class="language-btn" id="languageBtn">
+                            <i class="fas fa-globe"></i>
+                            <span id="currentLang">EN</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="language-dropdown" id="languageDropdown">
+                            <a href="#" class="language-option" data-lang="en">English</a>
+                            <a href="#" class="language-option" data-lang="zh">中文</a>
+                            <a href="#" class="language-option" data-lang="es">Español</a>
+                            <a href="#" class="language-option" data-lang="fr">Français</a>
+                            <a href="#" class="language-option" data-lang="ja">日本語</a>
+                            <a href="#" class="language-option" data-lang="ko">한국어</a>
+                            <a href="#" class="language-option" data-lang="pt">Português</a>
+                            <a href="#" class="language-option" data-lang="de">Deutsch</a>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/8613971750050" target="_blank" class="btn btn-whatsapp" data-i18n="join-whatsapp" title="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                        <span class="btn-text">WhatsApp</span>
+                    </a>
+                    <a href="https://t.me/NPNspoker" target="_blank" class="btn btn-primary" data-i18n="join-telegram" title="Telegram">
+                        <i class="fab fa-telegram"></i>
+                        <span class="btn-text">Telegram</span>
+                    </a>
+                    <a href="#" class="btn btn-wechat" data-i18n="join-wechat" title="微信聊天" id="wechatBtnNav">
+                        <i class="fab fa-weixin"></i>
+                        <span class="btn-text">微信聊天</span>
+                        <div class="qr-tooltip">
+                            <img src="images/wechat-qrcode.png" alt="WeChat QR Code" onerror="console.error('二维码图片加载失败:', this.src); this.style.display='none';">
+                            <p>扫一扫上面的二维码图案，加我为朋友</p>
+                        </div>
+                    </a>
+                    <a href="#" class="btn btn-three" data-i18n="join-three" title="san tiao聊天" id="santiaoBtnNav">
+                        <img src="images/santiao-logo.png" alt="san tiao" class="btn-icon" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';">
+                        <i class="fas fa-comments" style="display:none;"></i>
+                        <span class="btn-text">san tiao聊天</span>
+                    </a>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-poker-bg">
+            <div class="poker-element card card-a">
+                <span class="rank">A</span>
+                <span class="suit">♠</span>
+            </div>
+            <div class="poker-element card card-k">
+                <span class="rank">K</span>
+                <span class="suit">♥</span>
+            </div>
+            <div class="poker-element card card-q">
+                <span class="rank">Q</span>
+                <span class="suit">♦</span>
+            </div>
+            <div class="poker-element chip chip-1"></div>
+            <div class="poker-element chip chip-2"></div>
+            <div class="poker-element chip chip-3"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title" data-i18n="hero-title">Welcome to NPN Poker</h1>
+                <p class="hero-subtitle" data-i18n="hero-subtitle">The #1 online poker network on ClubGG</p>
+                <div class="hero-buttons">
+                    <a href="https://wa.me/8613971750050" target="_blank" class="btn btn-large btn-whatsapp" data-i18n="join-whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                        <span class="btn-text">WhatsApp</span>
+                    </a>
+                    <a href="https://t.me/NPNspoker" target="_blank" class="btn btn-large btn-primary" data-i18n="join-telegram">
+                        <i class="fab fa-telegram"></i>
+                        <span class="btn-text">Telegram</span>
+                    </a>
+                    <a href="#" class="btn btn-large btn-wechat" data-i18n="join-wechat" id="wechatBtnHero">
+                        <i class="fab fa-weixin"></i>
+                        <span class="btn-text">微信聊天</span>
+                        <div class="qr-tooltip">
+                            <img src="images/wechat-qrcode.png" alt="WeChat QR Code" onerror="console.error('二维码图片加载失败:', this.src); this.style.display='none';">
+                            <p>扫一扫上面的二维码图案，加我为朋友</p>
+                        </div>
+                    </a>
+                    <a href="#" class="btn btn-large btn-three" data-i18n="join-three" id="santiaoBtnHero">
+                        <img src="images/santiao-logo.png" alt="san tiao" class="btn-icon" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';">
+                        <i class="fas fa-comments" style="display:none;"></i>
+                        <span class="btn-text">san tiao聊天</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section id="why-us" class="why-us-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="why-choose-title">Why Choose NPN Poker?</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="feature-title" data-i18n="feature-trusted">Trusted & Established</h3>
+                    <p class="feature-description" data-i18n="feature-trusted-desc">Established in early 2022, built on trust and reputation. With a proven track record, active support, and a growing community — NPN Poker is one of the longest-running networks on ClubGG</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 class="feature-title" data-i18n="feature-service">The Best Customer Service</h3>
+                    <p class="feature-description" data-i18n="feature-service-desc">We pride ourselves on offering the best customer service in the industry, with 24/7 availability every day of the year.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3 class="feature-title" data-i18n="feature-deals">Best Deals Guaranteed</h3>
+                    <p class="feature-description" data-i18n="feature-deals-desc">The most rewarding grind in poker — with unbeatable Tipback deals, loyalty perks, freerolls, huge Bad Beat Jackpots, and leaderboard events packed with prizes.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="feature-title" data-i18n="feature-24-7">24/7 Games</h3>
+                    <p class="feature-description" data-i18n="feature-24-7-desc">Non-stop poker action at all stakes, anytime. Games run around the clock so you never have to wait — whether it's 3PM or 3 AM, the tables are always live.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="feature-title" data-i18n="feature-clubgg">Available On ClubGG</h3>
+                    <p class="feature-description" data-i18n="feature-clubgg-desc">Powered by the trusted ClubGG platform — secure, seamless, and proven. Available on Android, iOS, and Windows to deliver the most stable and reliable poker experience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Join Section -->
+    <section id="how-to-join" class="how-to-join-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="how-to-join-title">Start playing today in 3 easy steps!</h2>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                        <i class="fas fa-download"></i>
+                    </div>
+                    <h3 class="step-title" data-i18n="step-download">Download the ClubGG App</h3>
+                    <p class="step-description" data-i18n="step-download-desc">Available for iOS, Android, and Windows.</p>
+                    <div class="download-badges">
+                        <a href="https://apps.apple.com/us/app/clubgg-poker/id1529839330" target="_blank" class="download-badge app-store-badge">
+                            <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83&releaseDate=1276560000" alt="Download on the App Store">
+                        </a>
+                        <a href="https://play.google.com/store/apps/details?id=com.nsus.clubgg&hl=en_US&pli=1" target="_blank" class="download-badge google-play-badge">
+                            <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play">
+                        </a>
+                        <a href="apk/ClubGG_25_05_0239.apk" class="btn btn-apk" id="apkDownload" download="ClubGG_25_05_0239.apk" data-i18n="apk-download">
+                            <i class="fas fa-download"></i>
+                            <span>Download APK</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="step-title" data-i18n="step-join">Join One of Our Clubs</h3>
+                    <p class="step-description" data-i18n="step-join-desc">Join one of our clubs by using the club ID's provided on our clubs page. We have two clubs in different unions, check out our clubs to find the one that suits you — each club has its own perks, events, and player base.</p>
+                    <a href="#our-clubs" class="btn btn-outline" data-i18n="view-our-clubs">View Our Clubs</a>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+                        <i class="fab fa-telegram"></i>
+                    </div>
+                    <h3 class="step-title" data-i18n="step-message">Message Us on Telegram</h3>
+                    <p class="step-description" data-i18n="step-message-desc">Send a message to @NPNspoker on Telegram with your ClubGG username and Which club you have joined. Once approved by our admin, you will then be added to your own 24/7 personal support chat with our team.</p>
+                    <a href="https://t.me/NPNspoker" target="_blank" class="btn btn-primary" data-i18n="join-telegram">
+                        <i class="fab fa-telegram"></i>
+                        <span class="btn-text">Telegram</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotions Section -->
+    <section id="promotions" class="promotions-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="promotions-title">Promotions</h2>
+                <p class="section-subtitle" data-i18n="promotions-subtitle">Join us at NPN Poker and explore tournaments for all bankrolls and skill levels — all while enjoying our unbeatable Tipback, jackpots, and exclusive weekly promos.</p>
+            </div>
+            <div class="promotions-grid">
+                <div class="promotion-card">
+                    <div class="promotion-image">
+                        <i class="fas fa-percent"></i>
+                    </div>
+                    <h3 class="promotion-title" data-i18n="promo-tipback">Up To 50% Weekly Tipback!</h3>
+                </div>
+                <div class="promotion-card">
+                    <div class="promotion-image">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3 class="promotion-title" data-i18n="promo-wsop">Win A WSOP Main Event Package!</h3>
+                </div>
+                <div class="promotion-card">
+                    <div class="promotion-image">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3 class="promotion-title" data-i18n="promo-jackpot">Huge Bad Beat Jackpot!</h3>
+                </div>
+                <div class="promotion-card">
+                    <div class="promotion-image">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3 class="promotion-title" data-i18n="promo-referral">Lifetime Referral Bonus!</h3>
+                </div>
+                <div class="promotion-card">
+                    <div class="promotion-image">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3 class="promotion-title" data-i18n="promo-wpt">WPT Prime Championship!</h3>
+                </div>
+                <div class="promotion-card">
+                    <div class="promotion-image">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="promotion-title" data-i18n="promo-leaderboard">WPT MTT Leaderboard!</h3>
+                </div>
+                <div class="promotion-card">
+                    <div class="promotion-image">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3 class="promotion-title" data-i18n="promo-welcome">10% Welcome Bonus!</h3>
+                </div>
+                <div class="promotion-card">
+                    <div class="promotion-image">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="promotion-title" data-i18n="promo-brand-extra">Big Brand Extra Rewards!</h3>
+                </div>
+                <div class="promotion-card">
+                    <div class="promotion-image">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3 class="promotion-title" data-i18n="promo-daily-checkin">Daily Check-in Rewards!</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Clubs Section -->
+    <section id="our-clubs" class="our-clubs-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="join-our-club">Join Our Club</h2>
+            </div>
+            <div class="club-info-card">
+                <div class="club-details">
+                    <div class="club-detail-item">
+                        <div class="club-detail-label">
+                            <i class="fas fa-id-card"></i>
+                            <span data-i18n="club-id">Club ID</span>
+                        </div>
+                        <div class="club-detail-value">924529</div>
+                    </div>
+                    <div class="club-detail-item">
+                        <div class="club-detail-label">
+                            <i class="fas fa-gift"></i>
+                            <span data-i18n="referral-code">Referral Code</span>
+                        </div>
+                        <div class="club-detail-value-wrapper">
+                            <div class="club-detail-value">59747373</div>
+                            <button class="btn-copy" data-copy="59747373" data-i18n-title="copy-referral-code">
+                                <i class="fas fa-copy"></i>
+                                <span data-i18n="copy">Copy</span>
+                            </button>
+                        </div>
+                        <div class="club-detail-note" data-i18n="referral-note">(Fill in the invitation code and contact customer service to get exclusive benefits)</div>
+                    </div>
+                </div>
+                <div class="club-description">
+                    <p data-i18n="club-description">Join our exclusive club and become part of an exciting poker community! The club offers you unique benefits, activities, and an active member base. Come and experience it!</p>
+                </div>
+                <div class="club-screenshot">
+                    <img src="images/photo_2025-12-18_15-13-01.jpg" alt="NPN MASSIV Club screenshot">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="faq-title">Frequently asked questions and answers</h2>
+                <p class="section-subtitle" data-i18n="faq-subtitle">NPN Poker helps you enjoy safe, fun, and rewarding gameplay. Here are some common questions from our players:</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4 data-i18n="faq-what">What is NPN Poker?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-i18n="faq-what-answer">The #1 online poker network on ClubGG! We offer and extensive selection of clubs across multiple unions, giving you access to diverse player pool, huge events and nonstop action.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4 data-i18n="faq-safe">Is it safe to play on NPN Poker?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-i18n="faq-safe-answer">Yes — NPN Poker was Established in early 2022, built on trust and reputation. With a proven track record, active support, and a growing community — NPN Poker is one of the longest-running networks on ClubGG.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4 data-i18n="faq-chips">How do I get chips?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-i18n="faq-chips-answer">Once you have messaged @NPNspoker on Telegram and you're approved in one of our clubs, you will be added into a 24/7 support chat where you will be able to get and transfer chips anytime of the day.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4 data-i18n="faq-agent">How do I become an agent?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-i18n="faq-agent-answer">We're always looking for motivated agents! Message us on Telegram to learn more or visit our dedicated Agent Page for full details.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4 data-i18n="faq-bonus">Do you offer bonuses?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-i18n="faq-bonus-answer">Yes! We offer welcome bonuses, leaderboard rewards, random giveaway drops and Tipback deals + much more.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4 data-i18n="faq-games">What games do you offer?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-i18n="faq-games-answer">We run a wide variety of games including NLH, PLO4, PLO5, PLO6, Heads-Up, Multi-Table Tournaments (MTTs), SNGs (Sit & Gos), and AOF (All-In or Fold) games.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4 data-i18n="faq-country">Can I play from any country?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-i18n="faq-country-answer">Yes, NPN Poker clubs are accessible globally through the ClubGG app. While some unions may prioritize traffic from specific regions, most games are open to players worldwide.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section id="community" class="community-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="community-title">JOIN our COMMUNITY!</h2>
+                <p class="section-subtitle" data-i18n="community-subtitle">Be apart of the longest running online poker club on ClubGG. Join our Telegram Channel and follow us on socials to stay up to date with the latest club news, rewards and giveaways!</p>
+            </div>
+            <div class="social-links">
+                <a href="#" class="social-link" title="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="social-link" title="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-link" title="Twitter">
+                    <i class="fab fa-x-twitter"></i>
+                </a>
+                <a href="https://wa.me/8613971750050" target="_blank" class="social-link" title="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://t.me/NPNspoker" target="_blank" class="social-link" title="Telegram">
+                    <i class="fab fa-telegram"></i>
+                </a>
+                <a href="#" class="social-link" title="微信" id="wechatBtnSocial">
+                    <i class="fab fa-weixin"></i>
+                    <div class="qr-tooltip">
+                        <img src="images/wechat-qrcode.png" alt="WeChat QR Code">
+                        <p>扫一扫上面的二维码图案，加我为朋友</p>
+                    </div>
+                </a>
+                <a href="#" class="social-link" title="san tiao" id="santiaoBtnSocial">
+                    <img src="images/santiao-logo.png" alt="san tiao" class="social-icon-img" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-comments\'></i>';">
+                </a>
+            </div>
+            <a href="https://t.me/NPNspoker" target="_blank" class="btn btn-large btn-primary" data-i18n="join-telegram">
+                <i class="fab fa-telegram"></i>
+                <span class="btn-text">Telegram</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-text">NPNPoker</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title" data-i18n="footer-follow">Follow Us</h4>
+                    <div class="footer-social-links">
+                        <a href="#" class="footer-social-link" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="footer-social-link" title="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="footer-social-link" title="Twitter">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+                        <a href="https://wa.me/8613971750050" target="_blank" class="footer-social-link" title="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="https://t.me/NPNspoker" target="_blank" class="footer-social-link" title="Telegram">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="#" class="footer-social-link" title="微信" id="wechatBtnFooter">
+                            <i class="fab fa-weixin"></i>
+                            <div class="qr-tooltip">
+                                <img src="images/wechat-qrcode.png" alt="WeChat QR Code" onerror="console.error('二维码图片加载失败:', this.src); this.style.display='none';">
+                                <p>扫一扫上面的二维码图案，加我为朋友</p>
+                            </div>
+                        </a>
+                        <a href="#" class="footer-social-link" title="san tiao" id="santiaoBtnFooter">
+                            <img src="images/santiao-logo.png" alt="san tiao" class="footer-icon-img" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-comments\'></i>';">
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title" data-i18n="footer-links">Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#how-to-join">How to Join</a></li>
+                        <li><a href="#promotions">Promotions</a></li>
+                        <li><a href="#our-clubs">Our Clubs</a></li>
+                        <li><a href="#poker-agents">Poker Agents</a></li>
+                        <li><a href="https://t.me/NPNspoker" target="_blank">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="disclaimer">DISCLAIMER*<br>ClubGG is a free poker client that only offers poker gameplay with play money that doesn't have any monetary value and is not affiliated with, sponsoring, or endorsing this promotional activity.</p>
+                <p>&copy; 2025, NPN POKER. All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WeChat QR Code Modal -->
+    <div id="wechatQRModal" class="qr-modal">
+        <div class="qr-modal-content">
+            <span class="qr-modal-close">&times;</span>
+            <h3>微信二维码</h3>
+            <p>扫一扫上面的二维码图案，加我为朋友</p>
+            <img src="images/wechat-qrcode.png" alt="WeChat QR Code" class="qr-code-image" onerror="console.error('二维码图片加载失败:', this.src); alert('二维码图片加载失败，请检查文件路径');">
+        </div>
+    </div>
+
+    <!-- San Tiao QR Code Modal -->
+    <div id="santiaoQRModal" class="qr-modal">
+        <div class="qr-modal-content">
+            <span class="qr-modal-close">&times;</span>
+            <h3>san tiao 二维码</h3>
+            <p>扫一扫上面的二维码图案，加我为朋友</p>
+            <img src="images/santiao.jpg" alt="San Tiao QR Code" class="qr-code-image" onerror="console.error('二维码图片加载失败:', this.src); alert('二维码图片加载失败，请检查文件路径');">
+        </div>
+    </div>
+
+    <script src="visitor-tracker-server.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

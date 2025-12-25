@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>访客记录管理 - NPN Poker</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="admin-container">
+        <header class="admin-header">
+            <div class="container">
+                <h1><i class="fas fa-chart-line"></i> 访客记录管理</h1>
+                <div class="admin-actions">
+                    <button class="btn btn-primary" onclick="refreshData()">
+                        <i class="fas fa-sync-alt"></i> 刷新
+                    </button>
+                    <button class="btn btn-outline" onclick="exportData()">
+                        <i class="fas fa-download"></i> 导出CSV
+                    </button>
+                    <button class="btn btn-danger" onclick="clearData()">
+                        <i class="fas fa-trash"></i> 清空记录
+                    </button>
+                    <a href="index.html" class="btn btn-outline">
+                        <i class="fas fa-home"></i> 返回首页
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <main class="admin-main">
+            <div class="container">
+                <!-- 统计信息 -->
+                <section class="stats-section">
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3 id="totalVisitors">0</h3>
+                                <p>总访客数</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon today">
+                                <i class="fas fa-calendar-day"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3 id="todayVisitors">0</h3>
+                                <p>今日访客</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon unique">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3 id="uniqueIPs">0</h3>
+                                <p>独立IP数</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon browsers">
+                                <i class="fas fa-window-maximize"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3 id="browserCount">0</h3>
+                                <p>浏览器类型</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon clicks">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3 id="whatsappClicks">0</h3>
+                                <p>WhatsApp 点击</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon clicks">
+                                <i class="fab fa-telegram"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3 id="telegramClicks">0</h3>
+                                <p>Telegram 点击</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon clicks">
+                                <i class="fab fa-weixin"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3 id="wechatClicks">0</h3>
+                                <p>微信点击</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon clicks">
+                                <i class="fas fa-comments"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3 id="santiaoClicks">0</h3>
+                                <p>Santiao 点击</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon events">
+                                <i class="fas fa-download"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3 id="apkDownloads">0</h3>
+                                <p>APK 下载</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon events">
+                                <i class="fas fa-scroll"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3 id="pageScrolls">0</h3>
+                                <p>页面滚动</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 浏览器统计 -->
+                <section class="chart-section">
+                    <h2><i class="fas fa-chart-pie"></i> 浏览器分布</h2>
+                    <div id="browserChart" class="chart-container"></div>
+                </section>
+
+                <!-- 访客记录列表 -->
+                <section class="visitors-section">
+                    <div class="section-header">
+                        <h2><i class="fas fa-list"></i> 访客记录</h2>
+                        <div class="filter-controls">
+                            <input type="text" id="searchInput" placeholder="搜索IP、页面或浏览器..." class="search-input">
+                            <select id="filterBrowser" class="filter-select">
+                                <option value="">所有浏览器</option>
+                            </select>
+                            <select id="filterPage" class="filter-select">
+                                <option value="">所有页面</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="visitors-table-container">
+                        <table class="visitors-table">
+                            <thead>
+                                <tr>
+                                    <th>时间</th>
+                                    <th>IP地址</th>
+                                    <th>页面</th>
+                                    <th>浏览器</th>
+                                    <th>语言</th>
+                                    <th>平台</th>
+                                    <th>来源</th>
+                                    <th>分辨率</th>
+                                    <th>操作</th>
+                                </tr>
+                            </thead>
+                            <tbody id="visitorsTableBody">
+                                <tr>
+                                    <td colspan="9" class="empty-state">加载中...</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="pagination">
+                        <button id="prevPage" class="btn btn-outline" onclick="changePage(-1)">上一页</button>
+                        <span id="pageInfo">第 1 页，共 1 页</span>
+                        <button id="nextPage" class="btn btn-outline" onclick="changePage(1)">下一页</button>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="admin-server.js"></script>
+</body>
+</html>
